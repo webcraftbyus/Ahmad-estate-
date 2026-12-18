@@ -1,77 +1,37 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ahmad Estate - Faisalabad Property Dealer</title>
+ <!DOCTYPE html>
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahmad Estate - Faisalabad</title>
 <style>
-body{margin:0;font-family:Arial;background:#f5f5f5}
-.header{background:#0a1a2f;color:white;padding:15px;text-align:center}
-.header h1{margin:0;font-size:22px}
-.header p{margin:5px;color:#ccc}
-.hero{background:url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200') center/cover;height:380px;display:flex;align-items:center;justify-content:center;text-align:center;color:white}
-.hero-box{background:rgba(0,0,0,0.6);padding:25px;border-radius:15px}
-.hero-box h2{font-size:32px;margin:0}
-.hero-box p{font-size:16px}
-.btn{padding:12px 20px;border:none;border-radius:8px;margin:5px;font-size:16px;cursor:pointer}
-.btn-green{background:#00c853;color:white}
-.btn-blue{background:#2962ff;color:white}
-.search-box{background:white;margin:-20px 20px 20px;padding:20px;border-radius:12px;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
-.search-box input{width:100%;padding:12px;margin:5px 0;border:1px solid #ddd;border-radius:8px}
-.section{padding:15px}
-.card{background:white;border-radius:12px;overflow:hidden;margin-bottom:15px;box-shadow:0 2px 8px rgba(0,0,0,0.1)}
-.card img{width:100%;height:180px;object-fit:cover}
-.card-body{padding:15px}
-.price{color:#00c853;font-weight:bold;font-size:18px}
-</style>
-</head>
+body{margin:0;font-family:Arial;background:#f2f2f2}
+header{background:#00263d;color:white;text-align:center;padding:20px}
+header h1{margin:0}
+.hero{text-align:center;padding:30px 15px;background:#00263d;color:white}
+.hero h2{font-size:32px;animation:float 3s infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.btn{display:block;margin:10px auto;padding:15px;border-radius:10px;color:white;text-decoration:none;font-size:18px;font-weight:bold;width:90%;max-width:350px;text-align:center}
+.green{background:#22c55e;animation:glow 1.5s infinite}
+.blue{background:#2563eb}
+@keyframes glow{0%,100%{box-shadow:0 0 5px #22c55e}50%{box-shadow:0 0 20px #22c55e}}
+.box{background:white;margin:15px;padding:15px;border-radius:15px}
+.box input{width:95%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px}
+.cards{padding:15px}
+.card{background:white;border-radius:15px;overflow:hidden;margin-bottom:20px;box-shadow:0 2px 10px #0002}
+.card img{width:100%;height:200px;object-fit:cover}
+.card div{padding:15px}
+.card h3{margin:0}
+.call{background:#00263d;color:white;text-align:center;padding:20px}
+.call a{color:#22ff88;font-size:22px;font-weight:bold;text-decoration:none}
+</style></head>
 <body>
-
-<div class="header">
-<h1>🏠 Ahmad Estate</h1>
-<p>Faisalabad Property Dealer - Buy & Sell</p>
+<header><h1>🏠 Ahmad Estate</h1><p>Faisalabad Property Dealer - Buy & Sell</p></header>
+<div class="hero"><h2>Find Your Dream Home<br>in Faisalabad Easily</h2><p>Trusted Property Dealer in Faisalabad</p>
+<a class="btn green" href="https://wa.me/923019485263?text=Assalam-o-Alaikum!%20Mujhe%20Property%20Bechni%20Hai">I Want To Sell My Property</a>
+<a class="btn blue" href="https://wa.me/923019485263?text=Assalam-o-Alaikum!%20Mujhe%20Property%20Kharidni%20Hai">I Want To Buy Property</a></div>
+<div class="box"><h2>Search Property</h2><input placeholder="Search by Area, e.g. Madina Town, Canal Road"><input placeholder="Enter Your Budget"><a class="btn green" href="https://wa.me/923019485263">Search Now</a></div>
+<div class="cards">
+<div class="card"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"><div><h3>🏡 Plots For Sale</h3><p>Madina Town, Canal Road, Jhang Road - Best Location Plots</p><a class="btn blue" href="https://wa.me/923019485263?text=Mujhe%20Plot%20Chahiye">Plot Details - WhatsApp</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800"><div><h3>🏪 Shops For Sale</h3><p>Commercial Shops - Main Bazaar & Main Road Locations</p><a class="btn blue" href="https://wa.me/923019485263?text=Mujhe%20Shop%20Chahiye">Shop Details - WhatsApp</a></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800"><div><h3>🏠 Ghar For Sale</h3><p>5 Marla, 10 Marla, 1 Kanal - Beautiful Houses in Faisalabad</p><a class="btn blue" href="https://wa.me/923019485263?text=Mujhe%20Ghar%20Chahiye">Ghar Details - WhatsApp</a></div></div>
 </div>
-
-<div class="hero">
-<div class="hero-box">
-<h2>Find Your Dream Home in Faisalabad Easily</h2>
-<p>Trusted Property Dealer in Faisalabad</p>
-<button class="btn btn-green">I Want To Sell My Property</button>
-<button class="btn btn-blue">I Want To Buy Property</button>
-</div>
-</div>
-
-<div class="search-box">
-<h3>Search Property</h3>
-<input type="text" placeholder="Search by Area, e.g. Madina Town, Canal Road">
-<input type="text" placeholder="Enter Your Budget">
-<button class="btn btn-green" style="width:100%">Search Now</button>
-</div>
-
-<div class="section">
-<h2>All Properties in Faisalabad</h2>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800">
-<div class="card-body">
-<h3>5 Marla House - Madina Town</h3>
-<p class="price">Rs. 1.2 Crore</p>
-<p>4 Bed | 4 Bath | Gas + Water Available</p>
-<button class="btn btn-blue">View Details</button>
-</div>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800">
-<div class="card-body">
-<h3>10 Marla House - Canal Road</h3>
-<p class="price">Rs. 2.5 Crore</p>
-<p>5 Bed | 5 Bath | Near Main Road</p>
-<button class="btn btn-blue">View Details</button>
-</div>
-</div>
-
-</div>
-
-</body>
-</html>
+<div class="call"><h2>Call / WhatsApp Now</h2><a href="tel:+923019485263">📞 0301-9485263</a><br><br><a class="btn green" href="https://wa.me/923019485263">WhatsApp Karo</a><p>Ahmad Estate - Faisalabad</p></div>
+</body></html>
