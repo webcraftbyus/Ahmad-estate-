@@ -1,50 +1,86 @@
  <!DOCTYPE html>
-<html><head><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ahmad Estate - Faisalabad</title>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmad Estate | International Luxury Properties</title>
 <style>
-body{margin:0;font-family:Arial;background:#f2f2f2}
-.top{background:#ffcc00;color:#000;font-weight:bold;padding:10px;overflow:hidden;white-space:nowrap}
-.top span{display:inline-block;animation:move 12s linear infinite}
-@keyframes move{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
-header{background:#00263d;color:white;text-align:center;padding:20px}
-.hero{text-align:center;padding:30px 15px;background:#00263d;color:white}
-.hero h2{font-size:32px;animation:float 3s infinite}
-@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
-.btn{display:block;margin:10px auto;padding:15px;border-radius:10px;color:white;text-decoration:none;font-size:18px;font-weight:bold;width:90%;max-width:350px;text-align:center}
-.green{background:#22c55e;animation:glow 1.5s infinite}
-.blue{background:#2563eb}
-@keyframes glow{0%,100%{box-shadow:0 0 5px #22c55e}50%{box-shadow:0 0 25px #22c55e}}
-.box{background:white;margin:15px;padding:15px;border-radius:15px}
-.box input{width:95%;padding:12px;margin:8px 0;border:1px solid #ddd;border-radius:10px}
-.cards{padding:15px}
-.card{background:white;border-radius:15px;overflow:hidden;margin-bottom:20px;box-shadow:0 2px 10px #0002}
-.card img{width:100%;height:200px;object-fit:cover}
-.card div{padding:15px}
-.price{color:#16a34a;font-size:20px;font-weight:bold;margin:5px 0}
-.loc{color:#666;font-size:14px}
-.wa{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;text-decoration:none;z-index:999}
-.call{background:#00263d;color:white;text-align:center;padding:20px}
-.call a{color:#22ff88;font-size:22px;font-weight:bold;text-decoration:none}
-</style></head>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0f172a;color:#fff}
+header{position:sticky;top:0;background:#020617;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;z-index:99}
+.logo{font-size:24px;font-weight:bold;color:#facc15}
+.btn{background:#facc15;color:#000;padding:10px 18px;border-radius:30px;text-decoration:none;font-weight:bold;transition:.3s;display:inline-block}
+.btn:hover{transform:scale(1.08);background:#fff}
+.hero{padding:80px 20px;text-align:center;background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=1200') center/cover;animation:fade 1.2s ease}
+.hero h1{font-size:44px;animation:up 1s ease}
+.hero p{margin:15px 0 25px;font-size:18px;color:#e2e8f0}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes up{from{transform:translateY(40px);opacity:0}to{transform:translateY(0);opacity:1}}
+.section{padding:50px 20px;max-width:1100px;margin:auto}
+.section h2{text-align:center;margin-bottom:30px;color:#facc15;font-size:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:#1e293b;border-radius:18px;overflow:hidden;transition:.4s;animation:up 1s ease}
+.card:hover{transform:translateY(-10px) scale(1.02);box-shadow:0 20px 40px rgba(250,204,21,.25)}
+.card img{width:100%;height:200px;object-fit:cover;transition:.5s}
+.card:hover img{transform:scale(1.1)}
+.card div{padding:18px}
+.price{color:#22c55e;font-size:26px;font-weight:bold;margin:10px 0}
+.old{color:#94a3b8;text-decoration:line-through;font-size:15px}
+.tag{background:#dc2626;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:bold}
+footer{text-align:center;padding:30px;background:#020617;color:#94a3b8}
+.wa{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;text-decoration:none;animation:pulse 1.5s infinite;z-index:99}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}100%{box-shadow:0 0 0 18px rgba(37,211,102,0)}}
+</style>
+</head>
 <body>
-<div class="top"><span>🏠 AHMAD ESTATE - FAISALABAD 📞 Call / WhatsApp: 0301-9485263 🏠 TRUSTED PROPERTY DEALER 📞 0301-9485263</span></div>
-<header><h1>🏠 Ahmad Estate</h1><p>Faisalabad Property Dealer - Buy & Sell</p><p>📞 0301-9485263</p></header>
-<div class="hero"><h2>Find Your Dream House<br>in Faisalabad Easily</h2><p>Trusted Property Dealer in Faisalabad</p>
-<a class="btn green" href="https://wa.me/923019485263?text=Hello!%20I%20Want%20To%20Sell%20My%20Property">I Want To Sell My Property</a>
-<a class="btn blue" href="https://wa.me/923019485263?text=Hello!%20I%20Want%20To%20Buy%20Property">I Want To Buy Property</a></div>
+<header>
+<div class="logo">🏠 AHMAD ESTATE</div>
+<a class="btn" href="https://wa.me/923019485263">WhatsApp</a>
+</header>
 
-<div class="cards">
-<div class="card"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800"><div><h3>📍 Plots / Land For Sale</h3><p class="loc">📍 Madina Town, Faisalabad</p><p class="price">Price: Rs 25 Lakh - 5 Marla</p><a class="btn blue" href="https://wa.me/923019485263?text=Hello!%20I%20Need%20Land">I Need Land - WhatsApp</a></div></div>
+<section class="hero">
+<h1>International Luxury Properties</h1>
+<p>Buy Premium Homes Worldwide • Prices in US Dollars ($) • Trusted Global Service</p>
+<a class="btn" href="#properties">View Properties ↓</a>
+</section>
 
-<div class="card"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800"><div><h3>🏪 Shops For Sale</h3><p class="loc">📍 Main Bazaar, Faisalabad</p><p class="price">Price: Rs 80 Lakh</p><a class="btn blue" href="https://wa.me/923019485263?text=Hello!%20I%20Need%20Shop">I Need Shop - WhatsApp</a></div></div>
+<section class="section" id="properties">
+<h2>Featured Properties</h2>
+<div class="grid">
 
-<div class="card"><img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800"><div><h3>🏠 House For Sale - 5 Marla</h3><p class="loc">📍 Madina Town, Faisalabad</p><p class="price">Price: Rs 1 Crore 50 Lakh</p><a class="btn blue" href="https://wa.me/923019485263?text=Hello!%20I%20Need%205%20Marla%20House">I Need House - WhatsApp</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=800"><div><h3>🏠 House For Sale - 10 Marla</h3><p class="loc">📍 Canal Road, Faisalabad</p><p class="price">Price: Rs 2 Crore 80 Lakh</p><a class="btn blue" href="https://wa.me/923019485263?text=Hello!%20I%20Need%2010%20Marla%20House">I Need House - WhatsApp</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800"><div><h3>🏠 House For Sale - 1 Kanal</h3><p class="loc">📍 Jhang Road, Faisalabad</p><p class="price">Price: Rs 5 Crore</p><a class="btn blue" href="https://wa.me/923019485263?text=Hello!%20I%20Need%201%20Kanal%20House">I Need House - WhatsApp</a></div></div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800">
+<div><span class="tag">FOR SALE</span><h3 style="margin-top:10px">Luxury Villa</h3>
+<p>📍 Dubai, UAE • 5 Bed • 6 Bath • Private Pool</p>
+<p class="price">$950,000 <span class="old">$1,100,000</span></p>
+<a class="btn" href="https://wa.me/923019485263?text=I%20want%20Dubai%20Villa">Book Now</a></div>
 </div>
 
-<div class="call"><h2>Call / WhatsApp Now</h2><a href="tel:+923019485263">📞 0301-9485263</a><br><br><a class="btn green" href="https://wa.me/923019485263">WhatsApp Karo</a><p>Ahmad Estate - Faisalabad</p></div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800">
+<div><span class="tag">HOT DEAL</span><h3 style="margin-top:10px">Modern Family House</h3>
+<p>📍 London, UK • 4 Bed • 4 Bath • Garden</p>
+<p class="price">$720,000 <span class="old">$800,000</span></p>
+<a class="btn" href="https://wa.me/923019485263?text=I%20want%20London%20House">Book Now</a></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800">
+<div><span class="tag">PREMIUM</span><h3 style="margin-top:10px">Luxury Penthouse</h3>
+<p>📍 New York, USA • 3 Bed • 3 Bath • City View</p>
+<p class="price">$1,250,000 <span class="old">$1,400,000</span></p>
+<a class="btn" href="https://wa.me/923019485263?text=I%20want%20New%20York%20Penthouse">Book Now</a></div>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p><b>AHMAD ESTATE - INTERNATIONAL</b></p>
+<p>WhatsApp: +92 301 9485263</p>
+<p>Payment Accepted in USD ($) Worldwide</p>
+</footer>
+
 <a class="wa" href="https://wa.me/923019485263">💬</a>
-</body></html>
+</body>
+</html>
